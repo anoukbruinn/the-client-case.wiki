@@ -4,8 +4,10 @@ schetsen met de hand ( schets is detail en breakdown schets)
 
 Detail
 
-![IMG_7825](https://user-images.githubusercontent.com/112856687/193810572-16fa2484-98d5-4e1f-9141-e445fc0c1f8d.png)
 
-breakdown 
+![image1](https://user-images.githubusercontent.com/112856687/193811070-c5673e33-69cc-45cd-bb64-649d957fd071.jpeg)
 
-![IMG_7826](https://user-images.githubusercontent.com/112856687/193810626-b7d1e8e8-cab5-4478-861c-4e7400bc961e.png)
+
+Breakdown 
+
+![image0](https://user-images.githubusercontent.com/112856687/193811138-f74803aa-30c2-403a-9493-aced9cafb715.jpeg)
