@@ -13,3 +13,13 @@ Breakdown
 ![image0](https://user-images.githubusercontent.com/112856687/193811138-f74803aa-30c2-403a-9493-aced9cafb715.jpeg)
 
 ----------------------------------------------------------------------------------------------------------------------
+
+FIGMA (prototypes van desktop en mobile) 
+
+desktop
+
+<img width="1680" alt="Schermafbeelding 2022-10-04 om 13 45 18" src="https://user-images.githubusercontent.com/112856687/193811510-4578166a-def5-4007-9c43-4e8f9de69324.png">
+
+mobile
+
+<img width="1680" alt="Schermafbeelding 2022-10-04 om 13 44 32" src="https://user-images.githubusercontent.com/112856687/193811595-709ded3c-900e-4474-85a3-7a7330b9b2ba.png">
