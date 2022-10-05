@@ -1,6 +1,6 @@
 Om schetsen te maken heb ik prototypes gemaakt in figma, voordat ik deze heb gemaakt heb ik ook nog geschetst met de hand. 
 
-schetsen met de hand ( schets is detail en breakdown schets)
+schetsen met de hand ( schets in detail en breakdown schets)
 
 Detail
 
