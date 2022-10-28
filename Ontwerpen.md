@@ -23,3 +23,6 @@ desktop
 mobile
 
 <img width="1680" alt="Schermafbeelding 2022-10-04 om 13 44 32" src="https://user-images.githubusercontent.com/112856687/193811595-709ded3c-900e-4474-85a3-7a7330b9b2ba.png">
+
+* [github pages](https://github.com/anoukbruinn/the-client-case/wiki)
+* [Read Me](https://github.com/anoukbruinn/the-client-case#readme)
