@@ -1,1 +1,1 @@
-Welcome to the the-client-case wiki!
+* [Analyseren](https://github.com/anoukbruinn/the-client-case/wiki/Analyseren)
