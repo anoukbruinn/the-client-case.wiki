@@ -3,5 +3,6 @@
 * [Bouwen](https://github.com/anoukbruinn/the-client-case/wiki/Bouwen)
 * [Bronnen](https://github.com/anoukbruinn/the-client-case/wiki/Bronnen)
 * [Integreren](https://github.com/anoukbruinn/the-client-case/wiki/integreren)
-* 
-* 
+* [Kenmerken](https://github.com/anoukbruinn/the-client-case/wiki/Kenmerken)
+* [Ontwerpen](https://github.com/anoukbruinn/the-client-case/wiki/Ontwerpen)
+* [Testen](https://github.com/anoukbruinn/the-client-case/wiki/testen)
